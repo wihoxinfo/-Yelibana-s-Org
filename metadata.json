@@ -1,0 +1,12 @@
+{
+  "name": "Aura AI Headshot Studio",
+  "description": "Elite AI-powered photography. Transform casual captures into high-stakes professional portraits for corporate, creative, and modern roles.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "Image Transformation",
+    "Professional Lighting",
+    "Style Selection"
+  ]
+}

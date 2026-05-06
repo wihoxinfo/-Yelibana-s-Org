@@ -1,0 +1,17 @@
+{
+  "name": "Aura AI Headshot Studio",
+  "short_name": "Aura",
+  "description": "Elite AI-powered photography studio.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FDFCFB",
+  "theme_color": "#141414",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3687/3687412.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
